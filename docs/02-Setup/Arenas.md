@@ -6,6 +6,12 @@ slug: /setup/arenas
 
 Arenas are a crucial part of the plugin as they are where the games take place. You can set up multiple arenas but at least one is required for the plugin to function. The arenas dictate where supply drops are spawned, where chests are refilled along with other features of the plugin. This page contains the instructions on how to set up each arena for HungerGames.
 
+:::warning
+If you are running Minecraft 26.3 or higher, you **must** set `legacy-world-structure` to `false` in your configuration before proceeding with arena setup.
+
+Setting this to `false` enables **Modern Detection Mode**, allowing the plugin to identify and track your worlds (regardless of whether they were pre-built maps or generated locally). This ensures the plugin can accurately detect the regions and features of your arenas.
+:::
+
 ## **Selecting an Arena World**
 To set up an arena in a world, you need to first be in that arena world. To teleport to the world, run the `/hg teleport <player_name|all> <world_name>` command. 
 
